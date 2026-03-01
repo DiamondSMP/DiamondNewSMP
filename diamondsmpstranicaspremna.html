@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DiamondSMP</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap');
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(to bottom, #0f172a, #1e293b);
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .header {
+      width: 100%;
+      padding: 60px 20px 40px;
+      text-align: center;
+      position: relative;
+    }
+    .sword-container {
+      position: relative;
+      max-width: 500px;
+      margin: 0 auto 30px auto;
+    }
+    .sword-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+      filter: drop-shadow(0 10px 20px rgba(96,165,250,0.4));
+    }
+    h1 {
+      font-size: 5rem;
+      font-weight: 900;
+      color: #7dd3fc;
+      margin: 0.2em 0 0.1em 0;
+      letter-spacing: -1.8px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.7);
+    }
+    .description {
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      max-width: 720px;
+      margin: 0.5em auto 1.5em auto;
+      line-height: 1.45;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+    .buttons-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+    .join-btn {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(12px);
+      border: 2px solid #60a5fa;
+      border-radius: 16px;
+      padding: 18px 65px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(96,165,250,0.25);
+      min-width: 180px;
+      text-decoration: none;
+      color: inherit;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .join-btn:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 12px 35px rgba(96,165,250,0.4);
+      border-color: #3b82f6;
+      background: rgba(255,255,255,0.18);
+    }
+    .btn-label {
+      font-size: 1.2rem;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+      opacity: 0.9;
+    }
+    .btn-main {
+      font-size: 3.2rem;
+      font-weight: 900;
+      color: #93c5fd;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+    .main-content {
+      flex: 1;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 50px 25px;
+      text-align: center;
+      width: 100%;
+    }
+    footer {
+      padding: 40px 0 30px;
+      color: #94a3b8;
+      font-size: 1rem;
+      border-top: 1px solid #334155;
+      width: 100%;
+      text-align: center;
+    }
+    @media (max-width: 680px) {
+      h1 { font-size: 3.8rem; }
+      .description { font-size: 1.4rem; }
+      .btn-main { font-size: 2.6rem; }
+      .join-btn { padding: 16px 50px; min-width: 160px; }
+      .buttons-container { gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="sword-container">
+      <img
+        src="https://media.craiyon.com/2025-08-22/xUGQCdsKS8mvGh5XOmz5-Q.webp"
+        alt="Minecraft diamond sword emerging from cracked ground"
+        class="sword-img"
+      />
+    </div>
+    <h1>DiamondSMP</h1>
+    <p class="description">
+      Join the best survival server – no pay-to-win, active community, custom world and events 💎
+    </p>
+
+    <div class="buttons-container">
+      <div class="join-btn" onclick="copyIP()" title="Click to copy server IP">
+        <div class="btn-label">Minecraft Server</div>
+        <div class="btn-main">IP</div>
+      </div>
+
+      <a href="https://discord.gg/DAXFKcjMZf" target="_blank" class="join-btn" title="Join Discord">
+        <div class="btn-label">Discord Community</div>
+        <div class="btn-main">Discord</div>
+      </a>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <!-- Ovdje možeš dodati dodatne sekcije ako želiš (npr. pravila, features listu, galeriju) -->
+  </div>
+
+  <footer>
+    © DiamondSMP • Connect & Play!
+  </footer>
+
+  <script>
+    function copyIP() {
+      const realIP = "DiamondNowSMP.aternos.me:47202";
+      navigator.clipboard.writeText(realIP).then(() => {
+        alert("IP copied!\n\n" + realIP + "\n\nPaste in Minecraft → Add Server");
+      }).catch(() => {
+        alert("Copy failed – manual: " + realIP);
+      });
+    }
+  </script>
+</body>
+</html>
